@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard UI</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, sans-serif;
+        }
+
+        body{
+            background:#111;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            height:100vh;
+        }
+
+        .container{
+            width:1000px;
+            height:650px;
+            display:grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            grid-template-rows: 180px 180px 250px;
+            gap:15px;
+        }
+
+        .box{
+            background:linear-gradient(135deg,#4d4df5,#6a5cff);
+            border-radius:20px;
+            color:white;
+            padding:20px;
+            position:relative;  
+        }
+
+        .social{
+            
+            flex-direction:column;
+            justify-content:center;
+        }
+
+        .icons{
+            margin-top:20px;
+        }
+
+        .icon{
+            width:55px;
+            height:55px;
+            background:white;
+            color:#4d4df5;
+            display:inline-flex;
+            justify-content:center;
+            align-items:center;
+            border-radius:12px;
+            margin-right:10px;
+            font-size:24px;
+            font-weight:bold;
+        }
+
+        .likes,
+        .views{
+            text-align:center;
+            display:flex;
+            flex-direction:column;
+            justify-content:center;
+        }
+
+        .views h1{
+            font-size:70px;
+        }
+
+        .active h1{
+            font-size:65px;
+            margin-top:30px;
+        }
+
+        .design{
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            font-size:40px;
+            font-weight:bold;
+        }
+
+        .bottom{
+            grid-column:1/3;
+            overflow:hidden;
+        }
+
+        .bottom h2{
+            width:250px;
+            line-height:1.4;
+        }
+
+        
+
+        .subscribers{
+            background:#4d4df5;
+            display:flex;
+            flex-direction:column;
+            justify-content:space-between;
+        }
+
+        .subscribers h1{
+            font-size:80px;
+            text-align:center;
+            margin-bottom:30px;
+             grid-row:3/7;
+                grid-column:5/7;
+        }
+
+        .subscribers p{
+            color:rgb(255, 254, 254);
+        }
+        .box bottom{
+                grid-column:1/3;
+                overflow:hidden;
+               
+            }
+    
+            .box bottom h2{
+                width:250px;
+                line-height:1.4;
+
+        }
+
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <div class="box social">
+        <h3>A sample family of Apps</h3>
+
+        <div class="icons">
+            <span class="icon"></span>
+            <span class="icon"></span>
+            <span class="icon"></span>
+            <span class="icon"></span>
+        </div>
+    </div>
+
+    <div class="box likes">
+        <h1>25K</h1>
+        <p>Weekly Likes</p>
+    </div>
+
+    <div class="box views">
+        <h1>50K</h1>
+        <p>Weekly Viewers</p>
+    </div>
+
+    <div class="box active">
+        <h3>Active Users</h3>
+        <h1>1,538</h1>
+    </div>
+
+    <div class="box design">
+        DESIGN
+    </div>
+
+    <div class="box subscribers">
+        <p>Total Subscribers</p>
+        <h1>200K</h1>
+    </div>
+
+    <div class="box bottom">
+        <h2>A place to learn UI Design & Web Design. </h2>
+
+    </div>
+
+</div>
+
+</body>
+</html>
